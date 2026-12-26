@@ -1,0 +1,10 @@
+// Configuração do Worker que serve o site da K&L (só arquivos estáticos, sem código de servidor).
+// A Cloudflare publica a pasta ./site a cada push na branch main (Workers Builds).
+{
+  "name": "kl-chinelos",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  }
+}

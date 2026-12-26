@@ -1,0 +1,1332 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="K&L Havaianas Personalizadas em Artur Nogueira: toque nos pins que você quer, escolha a cor e a numeração, veja a simulação e peça pelo WhatsApp." />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="K&amp;L — Havaianas Personalizadas" />
+<meta property="og:description" content="Escolha os pins, a cor e a numeração, veja a simulação e peça pelo WhatsApp. Artur Nogueira." />
+<meta property="og:url" content="https://kl-chinelos.eddcesilva.workers.dev/" />
+<meta property="og:image" content="https://kl-chinelos.eddcesilva.workers.dev/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="theme-color" content="#fdf3f4" />
+<title>K&amp;L — Havaianas Personalizadas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  button, [role="button"], select, summary, input:not([type="checkbox"],[type="radio"]) { min-height: 2.25rem; }
+  body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+</style>
+<style>
+  :root{
+    --bg:#fdf3f4; --bg2:#fbe7ea; --surface:#fffafb; --surface2:#fff;
+    --ink:#4a2c33; --muted:#8a646d; --rose:#c65d7c; --rose-deep:#a84363;
+    --gold:#b08a3e; --gold-soft:#d9bc7a; --line:#eed3d9;
+    --chip:#fff; --shadow:0 24px 50px -24px rgba(168,67,99,.35);
+    --wa:#1faa55; --wa-ink:#fff; --bubble:#e7f6ec; --bubble-ink:#23402e;
+    --nav:rgba(253,243,244,.9); --sim-bg:#f7e3e8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#221419; --bg2:#2c1a21; --surface:#2e1d24; --surface2:#35222b;
+      --ink:#f6e3e8; --muted:#c9a3ad; --rose:#e58aa5; --rose-deep:#eda9bc;
+      --gold:#d9bc7a; --gold-soft:#b08a3e; --line:#4a3039;
+      --chip:#35222b; --shadow:0 24px 50px -24px rgba(0,0,0,.7);
+      --bubble:#1e3a2a; --bubble-ink:#d9f2e2;
+      --nav:rgba(34,20,25,.9); --sim-bg:#3a242e;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important;transition:none!important} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Jost",system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.05;margin:0;font-weight:600}
+  h2{font-size:clamp(2rem,4.5vw,3rem)}
+  h2 em, h1 em{color:var(--rose);font-style:italic}
+  .lead{color:var(--muted);max-width:60ch}
+  section{padding:72px 0}
+  .rule{width:64px;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold-soft));border:0;margin:18px 0}
+
+  .nav{position:sticky;top:0;z-index:40;background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:18px;padding:10px 20px;max-width:1180px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto}
+  .brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:1.5px solid var(--gold-soft)}
+  .brand b{font-family:"Cormorant Garamond",serif;font-size:1.45rem;letter-spacing:.02em;line-height:1}
+  .brand small{display:block;font-family:"Jost",sans-serif;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .nav a.link{text-decoration:none;color:var(--muted);font-weight:500;padding:8px 4px}
+  .nav a.link:hover{color:var(--rose)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:13px 26px;font:inherit;font-weight:600;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s,background .15s,color .15s}
+  .btn:active{transform:scale(.98)}
+  .btn-rose{background:var(--rose);color:#fff}
+  .btn-rose:hover{background:var(--rose-deep)}
+  .btn-ghost{background:transparent;border-color:var(--gold);color:var(--ink)}
+  .btn-ghost:hover{background:var(--bg2)}
+  .btn-wa{background:var(--wa);color:var(--wa-ink);width:100%;font-size:1.05rem;padding:16px 26px}
+  .btn-wa:hover{filter:brightness(1.06)}
+  .btn-img{width:100%;margin-top:10px}
+  .btn-sm{padding:9px 18px;font-size:.95rem}
+  .btn svg{width:19px;height:19px;flex:none}
+
+  .hero{background:radial-gradient(720px 460px at 88% -6%,var(--bg2),transparent 65%),radial-gradient(560px 420px at -8% 30%,var(--bg2),transparent 60%),var(--bg);overflow:hidden}
+  .hero-in{display:grid;grid-template-columns:1.05fr .82fr;gap:56px;align-items:center;padding:64px 20px 84px}
+  .place{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:500;color:var(--muted)}
+  .place i{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:none}
+  h1{font-size:clamp(3rem,7vw,5.2rem);margin:22px 0 18px}
+  .hero p.sub{font-size:1.18rem;color:var(--muted);max-width:46ch;margin:0 0 30px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+  .hero-note{margin-top:22px;color:var(--muted);font-size:.95rem;display:flex;gap:8px;align-items:center}
+  .hero-note svg{width:17px;height:17px;color:var(--gold);flex:none}
+  .hero-photo{position:relative;justify-self:center;width:min(420px,100%)}
+  .arch{border-radius:999px 999px 26px 26px;padding:10px;border:1.5px solid var(--gold-soft);background:var(--surface)}
+  .arch img{border-radius:999px 999px 20px 20px;aspect-ratio:520/850;object-fit:cover;width:100%}
+  .hero-logo{position:absolute;left:-34px;bottom:44px;width:138px;height:138px;border-radius:50%;object-fit:cover;border:3px solid var(--surface);box-shadow:var(--shadow)}
+  .hero-chip{position:absolute;right:-12px;bottom:-16px;background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:11px 16px;box-shadow:var(--shadow);font-size:.92rem;max-width:250px}
+  .hero-chip b{color:var(--rose)}
+  .spark{position:absolute;color:var(--gold);opacity:.75}
+  .spark svg{width:22px;height:22px}
+
+  .ribbon{border-block:1px solid var(--line);background:var(--surface);overflow:hidden;padding:13px 0}
+  .ribbon-track{display:flex;gap:0;width:max-content;animation:slide 36s linear infinite}
+  .ribbon span{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.25rem;color:var(--muted);padding:0 14px;white-space:nowrap}
+  .ribbon span::after{content:"✦";color:var(--gold);font-size:.8rem;margin-left:28px;font-style:normal}
+  @keyframes slide{to{transform:translateX(-50%)}}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:44px}
+  .step{border-top:2px solid var(--gold-soft);padding-top:20px}
+  .step .n{font-family:"Cormorant Garamond",serif;font-size:3rem;color:var(--rose);line-height:1}
+  .step h3{font-size:1.55rem;margin:10px 0 8px}
+  .step p{color:var(--muted);margin:0}
+
+  /* catalog */
+  .catalogo{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+  .toolbar{position:sticky;top:65px;z-index:30;display:flex;gap:10px;flex-wrap:wrap;align-items:center;
+    background:var(--nav);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:12px;margin:34px 0 8px;box-shadow:var(--shadow)}
+  .toolbar .search{flex:1 1 220px;position:relative}
+  .toolbar input,.toolbar select{width:100%;font:inherit;color:var(--ink);background:var(--surface2);border:1.5px solid var(--line);border-radius:12px;padding:11px 14px}
+  .toolbar input:focus,.toolbar select:focus{outline:2px solid var(--rose);outline-offset:1px;border-color:transparent}
+  .toolbar select{flex:0 1 240px;width:auto}
+  .toggle{font:inherit;font-weight:600;border:1.5px solid var(--line);background:var(--chip);color:var(--muted);border-radius:999px;padding:10px 18px;cursor:pointer}
+  .toggle[aria-pressed="true"]{background:var(--rose);border-color:var(--rose);color:#fff}
+  .cat-count{color:var(--muted);font-size:.95rem;margin:14px 2px 0}
+  .theme{margin-top:40px}
+  .theme-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:8px}
+  .theme-head h3{font-size:1.75rem}
+  .theme-head .range{color:var(--gold);font-weight:600;font-size:.9rem}
+  .theme-head .sel-n{margin-left:auto;color:var(--rose);font-weight:600;font-size:.95rem}
+  .pin-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:14px;margin-top:18px}
+  .pin-card{position:relative;background:var(--surface);border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s}
+  .pin-card.selected{border-color:var(--rose);box-shadow:0 14px 30px -18px rgba(168,67,99,.55)}
+  .pin-main{all:unset;display:block;cursor:pointer;text-align:left}
+  .pin-main:focus-visible{outline:3px solid var(--rose);outline-offset:-3px}
+  .pin-photo{aspect-ratio:1;background-color:#8f959a;background-repeat:no-repeat}
+  .pin-meta{padding:9px 11px 11px}
+  .pin-meta .code{display:inline-block;font-weight:600;color:var(--rose);background:var(--bg2);border-radius:999px;padding:1px 9px;font-size:.82rem}
+  .pin-card.selected .code{background:var(--rose);color:#fff}
+  .pin-meta .name{display:block;margin-top:5px;font-size:.93rem;line-height:1.3;color:var(--ink)}
+  .pin-check{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;background:var(--rose);color:#fff;
+    display:none;align-items:center;justify-content:center;font-weight:700;box-shadow:0 6px 14px -6px rgba(0,0,0,.5);z-index:2}
+  .pin-card.selected .pin-check{display:flex}
+  .pin-qty{display:none;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:6px 8px;background:var(--bg2)}
+  .pin-card.selected .pin-qty{display:flex}
+  .pin-qty button{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--line);background:var(--chip);color:var(--ink);font-size:1.15rem;cursor:pointer;line-height:1}
+  .pin-qty output{font-weight:600}
+  .cat-empty{display:none;text-align:center;color:var(--muted);padding:48px 20px;border:1.5px dashed var(--line);border-radius:20px;margin-top:30px}
+  .cat-empty.show{display:block}
+  .insta-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .insta-links a{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--rose);text-decoration:none;
+    border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px}
+  .insta-links a:hover{border-color:var(--rose)}
+  .insta-links svg{width:17px;height:17px}
+
+  /* builder */
+  .builder{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px;margin-top:44px;align-items:start}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:var(--shadow)}
+  .panel h3{font-size:1.7rem;margin-bottom:4px}
+  .panel .hint{color:var(--muted);margin:0 0 18px;font-size:.97rem}
+  .sim-panel{position:sticky;top:84px}
+  .sim-stage{position:relative;border-radius:20px;overflow:hidden;background:
+    radial-gradient(420px 300px at 50% 0%,rgba(255,255,255,.55),transparent 70%),var(--sim-bg);
+    border:1px solid var(--line)}
+  .sim-stage svg{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+  .sim-stage .kl-pin{touch-action:none}
+  .sim-stage .kl-pin:active{cursor:grabbing}
+  .sim-view{position:absolute;top:10px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--nav);border:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .sim-view button{font:inherit;font-size:.82rem;font-weight:500;border:0;background:transparent;color:var(--muted);border-radius:999px;padding:5px 12px;min-height:2rem;cursor:pointer;white-space:nowrap}
+  .sim-view button[aria-pressed="true"]{background:var(--rose);color:#fff}
+  .sim-tip{margin:12px 2px 0;color:var(--muted);font-size:.9rem}
+  .sim-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .sim-tools .toggle{font:inherit;font-size:.9rem;font-weight:500;border:1.5px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:8px 16px;cursor:pointer}
+  .sim-tools .toggle[aria-pressed="true"]{background:var(--rose);border-color:var(--rose);color:#fff}
+  .sim-tight{margin:8px 2px 0;color:var(--rose-deep);font-size:.88rem}
+  .sim-picked{display:flex;align-items:center;gap:10px;margin-top:12px;padding:10px 12px;border:1px solid var(--line);border-radius:16px;background:var(--surface2)}
+  .sim-picked[hidden]{display:none}
+  .sim-picked .sel-thumb{width:44px;height:44px}
+  .sim-picked .what{flex:1;min-width:0;line-height:1.3;font-size:.95rem}
+  .sim-picked .what span{display:block;color:var(--muted);font-size:.85rem}
+  .sim-picked .btn{padding:7px 14px;font-size:.88rem}
+  .btn:disabled{opacity:.5;cursor:default}
+  .btn.is-busy{opacity:.6;cursor:progress}
+  .sim-pin-old{position:absolute;width:10.5%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+    border:3px solid #fff;box-shadow:0 8px 18px -6px rgba(60,25,35,.55);background-color:#8f959a;background-repeat:no-repeat;z-index:3}
+  .sim-letter{display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;font-weight:700;
+    font-size:clamp(18px,4.5vw,30px);color:#5c4310;background:linear-gradient(145deg,#f3dfae,#c9a24d)}
+  .sim-letter.prata{color:#3d454c;background:linear-gradient(145deg,#f2f4f6,#aeb8bf)}
+  .sim-letter.strass{color:#6b5a1e;background:radial-gradient(circle at 35% 30%,#fff,#e8d9a8 55%,#b08a3e)}
+  .sim-empty{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);background:var(--surface2);border:1px solid var(--line);
+    border-radius:999px;padding:8px 18px;color:var(--muted);font-size:.93rem;white-space:nowrap;z-index:4;box-shadow:var(--shadow)}
+  .sim-caption{margin:14px 2px 0;color:var(--muted);font-size:.95rem}
+  .sim-caption b{color:var(--ink)}
+  .sim-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  .sim-actions .btn{flex:1}
+  label.f{display:block;font-weight:600;margin:22px 0 9px}
+  label.f:first-of-type{margin-top:0}
+  .field{width:100%;font:inherit;color:var(--ink);background:var(--surface2);border:1.5px solid var(--line);border-radius:14px;padding:13px 15px}
+  .field:focus{outline:2px solid var(--rose);outline-offset:1px;border-color:transparent}
+  textarea.field{resize:vertical;min-height:74px}
+  .swatches{display:flex;flex-wrap:wrap;gap:10px}
+  .swatch{display:flex;flex-direction:column;align-items:center;gap:5px;background:none;border:0;cursor:pointer;font:inherit;
+    font-size:.8rem;color:var(--muted);padding:4px 2px;width:62px}
+  .swatch i{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);display:block;transition:transform .12s}
+  .swatch[aria-pressed="true"]{color:var(--ink);font-weight:600}
+  .swatch[aria-pressed="true"] i{border-color:var(--rose);box-shadow:0 0 0 3px var(--bg2),0 0 0 5px var(--rose);transform:scale(1.06)}
+  .seg{display:flex;gap:8px;flex-wrap:wrap}
+  .seg button{font:inherit;font-weight:500;border:1.5px solid var(--line);background:var(--chip);color:var(--muted);border-radius:999px;padding:10px 20px;cursor:pointer}
+  .seg button[aria-pressed="true"]{background:var(--rose);border-color:var(--rose);color:#fff}
+  .hint-sm{margin:8px 2px 10px;color:var(--muted);font-size:.88rem}
+  .letters{display:grid;grid-template-columns:repeat(9,1fr);gap:7px;margin-top:14px}
+  .letters button{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:600;border:1.5px solid var(--line);background:var(--chip);color:var(--ink);border-radius:12px;padding:7px 0;cursor:pointer}
+  .letters button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+  .sel-empty{border:1.5px dashed var(--line);border-radius:16px;padding:20px;text-align:center;color:var(--muted)}
+  .sel-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+  .sel-item{display:flex;align-items:center;gap:12px;background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:8px 12px 8px 8px}
+  .sel-thumb{width:52px;height:52px;border-radius:12px;flex:none;background-color:#8f959a;background-repeat:no-repeat}
+  .sel-thumb.letter{display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-weight:700;color:#5c4310;background:linear-gradient(145deg,#f3dfae,#c9a24d)}
+  .sel-item .what{flex:1;min-width:0}
+  .sel-item .what b{color:var(--rose)}
+  .sel-item .what span{color:var(--muted);font-size:.92rem}
+  .qty{display:flex;align-items:center;gap:2px}
+  .qty button{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);background:var(--chip);color:var(--ink);font-size:1.1rem;cursor:pointer;line-height:1}
+  .qty output{min-width:26px;text-align:center;font-weight:600}
+  .rm{width:36px;height:36px;border-radius:50%;border:0;background:transparent;color:var(--muted);cursor:pointer;font-size:1.05rem}
+  .rm:hover{color:var(--rose)}
+  .sel-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;color:var(--muted);font-size:.95rem}
+  .clear{background:none;border:0;color:var(--rose);font:inherit;font-weight:600;cursor:pointer;padding:8px 4px}
+  .preview{margin-top:22px}
+  .preview h4{margin:0 0 10px;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .bubble{background:var(--bubble);color:var(--bubble-ink);border-radius:4px 18px 18px 18px;padding:16px 18px;white-space:pre-wrap;font-size:.98rem;box-shadow:0 10px 24px -16px rgba(0,0,0,.35)}
+  .error{display:none;margin-top:14px;background:#fdecec;color:#8c2b2b;border:1px solid #f3c2c2;border-radius:14px;padding:12px 16px;font-size:.95rem}
+  @media (prefers-color-scheme: dark){ .error{background:#43202a;color:#f3c2cd;border-color:#6b3542} }
+  .error.show{display:block}
+  .form-actions{margin-top:20px;display:flex;flex-direction:column;gap:11px}
+  .copy-btn{background:none;border:0;color:var(--muted);font:inherit;font-weight:500;cursor:pointer;padding:8px;text-decoration:underline;text-underline-offset:3px}
+  .fine{color:var(--muted);font-size:.9rem;text-align:center;margin:0}
+
+  .faq{max-width:760px;margin:40px auto 0}
+  details{border-bottom:1px solid var(--line);padding:6px 0}
+  summary{cursor:pointer;font-family:"Cormorant Garamond",serif;font-size:1.4rem;font-weight:600;padding:12px 4px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin:0 4px 16px}
+
+  footer{border-top:1px solid var(--line);background:var(--surface);padding:52px 0 44px;text-align:center}
+  footer img{width:104px;height:104px;border-radius:50%;object-fit:cover;margin:0 auto 16px;border:2px solid var(--gold-soft)}
+  footer .name{font-family:"Cormorant Garamond",serif;font-size:1.8rem;font-weight:600}
+  footer p{color:var(--muted);margin:6px 0 18px}
+  .foot-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+  .mobile-bar{display:none}
+  @media (max-width:860px){
+    section{padding:52px 0}
+    .nav a.link{display:none}
+    .nav .btn{white-space:nowrap;padding:10px 16px;font-size:.92rem}
+    .brand small{font-size:.6rem;letter-spacing:.13em}
+    .hero-in{grid-template-columns:1fr;gap:44px;padding:44px 20px 68px}
+    .hero-photo{width:min(340px,88%)}
+    .hero-logo{left:-16px;width:104px;height:104px;bottom:52px}
+    .hero-chip{right:-4px}
+    .steps,.builder{grid-template-columns:1fr}
+    .sim-panel{position:static;order:-1}
+    .letters{grid-template-columns:repeat(7,1fr)}
+    .panel{padding:22px 18px}
+    .toolbar{top:63px}
+    .sim-view button{padding:5px 10px}
+    .pin-grid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+    body{padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:12px;align-items:center;
+      background:var(--nav);backdrop-filter:blur(12px);border-top:1px solid var(--line);
+      padding:12px 16px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+      transform:translateY(0);transition:transform .25s}
+    .mobile-bar.hidden{transform:translateY(110%)}
+    .mobile-bar .count{font-size:.92rem;color:var(--muted);line-height:1.25}
+    .mobile-bar .count b{display:block;color:var(--ink);font-size:1rem}
+    .mobile-bar .btn{flex:1}
+    .bar-thumbs{display:flex;flex:none;padding-left:8px}
+    .bar-thumbs[hidden]{display:none}
+    .bar-thumbs span{width:34px;height:34px;border-radius:50%;margin-left:-10px;border:2px solid #d9bc7a;background-color:#8f959a;background-repeat:no-repeat;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+    .bar-thumbs span.l{display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#f3dfae,#c9a24d);color:#5c4310;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.1rem}
+  }
+  .toast{position:fixed;left:50%;bottom:104px;transform:translate(-50%,16px);background:var(--ink);color:var(--bg);border-radius:999px;padding:11px 22px;font-weight:500;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:90vw;text-align:center}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  @media (max-width:600px){
+    .theme{margin-top:26px}
+    .pin-grid{display:flex;overflow-x:auto;gap:10px;margin:14px -20px 0;padding:2px 20px 10px;scroll-snap-type:x proximity;scroll-padding-left:20px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .pin-grid::-webkit-scrollbar{display:none}
+    .pin-card{flex:0 0 38%;scroll-snap-align:start}
+    .toolbar{display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px}
+    .toolbar .search{grid-column:1/-1}
+    .toolbar select{width:100%}
+    .toolbar input,.toolbar select{padding:9px 12px}
+    .toolbar .toggle{padding:9px 14px;font-size:.9rem;white-space:nowrap}
+    .sim-actions .btn{padding:11px 14px;font-size:.95rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#topo" aria-label="K&L Havaianas Personalizadas">
+      <img src="logo.jpg?v=6" alt="" />
+      <span><b>K&amp;L</b><small>Havaianas Personalizadas</small></span>
+    </a>
+    <a class="link" href="#como-funciona">Como funciona</a>
+    <a class="link" href="#catalogo">Pins</a>
+    <a class="link" href="#montar">Simulação</a>
+    <a class="link" href="#duvidas">Dúvidas</a>
+    <a class="btn btn-rose btn-sm" href="#catalogo">Escolher pins</a>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="place"><i></i> Artur Nogueira · sob encomenda</span>
+        <h1>Seu chinelo,<br /><em>do seu jeito.</em></h1>
+        <p class="sub">Havaianas personalizadas com pins escolhidos por você — patinhas, borboletas, conchas, letras e muito mais — montadas com carinho, uma a uma.</p>
+        <div class="cta-row">
+          <a class="btn btn-rose" href="#catalogo">Escolher os pins
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#montar">Ver a simulação</a>
+        </div>
+        <p class="hero-note">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></svg>
+          Toque nos pins, escolha cor e numeração e veja como fica — depois é só enviar pelo WhatsApp.
+        </p>
+      </div>
+      <div class="hero-photo">
+        <span class="spark" style="top:6%;left:-26px"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></svg></span>
+        <span class="spark" style="top:34%;right:-24px"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></svg></span>
+        <div class="arch">
+          <img src="exemplo.jpg?v=6" alt="Par de Havaianas brancas personalizadas com pins de patinha rosa e logo dourada nas tiras" />
+        </div>
+        <img class="hero-logo" src="logo.jpg?v=6" alt="Logo circular rosa e dourada da K&L Havaianas Personalizadas" />
+        <div class="hero-chip"><b>Exemplo montado:</b> chinelo branco com patinhas e logo dourada</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ribbon" aria-hidden="true"><div class="ribbon-track" id="ribbon"></div></div>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <h2>Como <em>funciona</em></h2>
+      <hr class="rule" />
+      <p class="lead">Você escolhe cada detalhe tocando nas opções — sem precisar digitar código nenhum — e a K&amp;L monta o seu par sob encomenda:</p>
+      <div class="steps">
+        <div class="step">
+          <div class="n">1</div>
+          <h3>Toque nos pins</h3>
+          <p>São mais de 270 pingentes com foto, organizados por tema. Toque para selecionar, toque de novo para tirar e ajuste a quantidade de cada um.</p>
+        </div>
+        <div class="step">
+          <div class="n">2</div>
+          <h3>Cor e numeração</h3>
+          <p>Escolha a cor do chinelo e a sua numeração nos botões. Quer seu nome ou inicial? Tem letras de A a Z em strass, dourado e prata.</p>
+        </div>
+        <div class="step">
+          <div class="n">3</div>
+          <h3>Simulação e WhatsApp</h3>
+          <p>Veja a simulação do par com os pins nas tiras, baixe a imagem se quiser e envie o pedido: a mensagem já vai pronta para o WhatsApp da loja.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalogo" id="catalogo">
+    <div class="wrap">
+      <h2>Escolha os <em>pins</em></h2>
+      <hr class="rule" />
+      <p class="lead">Toque num pin para adicionar ao seu chinelo. Use a busca ou filtre por tema para encontrar mais rápido — patinhas, conchas, borboletas, olho grego e muito mais.</p>
+
+      <div class="toolbar" role="search">
+        <div class="search">
+          <input id="search" type="search" placeholder="Buscar: patinha, concha, P83…" aria-label="Buscar pin por nome ou código" autocomplete="off" />
+        </div>
+        <select id="theme-filter" aria-label="Filtrar por tema"></select>
+        <button class="toggle" id="only-selected" type="button" aria-pressed="false">Só selecionados</button>
+      </div>
+      <p class="cat-count" id="cat-count" role="status"></p>
+
+      <div id="catalog"></div>
+      <div class="cat-empty" id="cat-empty">Nenhum pin encontrado com esse filtro.<br />Tente outra palavra ou limpe a busca.</div>
+
+      <div class="insta-links">
+        <a href="https://www.instagram.com/p/DhJKTZEjHFW/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+          Catálogo parte 1 no Instagram</a>
+        <a href="https://www.instagram.com/p/DhNiH3tj9l-/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+          Catálogo parte 2 no Instagram</a>
+        <a href="https://www.instagram.com/p/DhNl1T_j9gk/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+          Catálogo parte 3 no Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="montar">
+    <div class="wrap">
+      <h2>Cor, tamanho e <em>simulação</em></h2>
+      <hr class="rule" />
+      <p class="lead">Escolha a cor e a numeração e veja o par montado com os pins que você selecionou. A disponibilidade da cor é confirmada no WhatsApp.</p>
+
+      <div class="builder">
+        <div class="panel sim-panel">
+          <h3>Simulação do seu par</h3>
+          <p class="hint">Imagem ilustrativa: a posição final dos pins é combinada na montagem.</p>
+          <div class="sim-stage" id="sim-stage">
+            <svg id="sim-svg" viewBox="0 0 640 720" role="img" aria-label="Simulação do par de chinelos com os pins escolhidos nas tiras"></svg>
+            <div class="sim-view" id="sim-view" role="group" aria-label="Aproximar">
+              <button type="button" data-view="pair" aria-pressed="true">Par</button>
+              <button type="button" data-view="L" aria-pressed="false">Pé esquerdo</button>
+              <button type="button" data-view="R" aria-pressed="false">Pé direito</button>
+            </div>
+            <div class="sim-empty" id="sim-empty">Toque nos pins do catálogo para ver aqui</div>
+          </div>
+          <div class="sim-tools"><button type="button" class="toggle" id="sim-nums" aria-pressed="false">Mostrar a ordem dos pins</button></div>
+          <p class="sim-tip">Arraste um pin para mudar de lugar na tira e toque nele para ver qual é. Para ajustar com calma, use <b>Pé esquerdo</b> ou <b>Pé direito</b>.</p>
+          <p class="sim-tight" id="sim-tight" hidden>Muitos pins numa tira: na simulação eles aparecem menores. Na montagem a K&amp;L combina com você a melhor distribuição.</p>
+          <div class="sim-picked" id="sim-picked" hidden></div>
+          <p class="sim-caption" id="sim-caption"></p>
+          <div class="sim-actions">
+            <button class="btn btn-ghost" id="download-sim" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+              Baixar simulação
+            </button>
+            <button class="btn btn-ghost" id="share-sim" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.7 10.7l6.6-3.4M8.7 13.3l6.6 3.4"/></svg>
+              Compartilhar
+            </button>
+            <button class="btn btn-ghost" id="sim-reset" type="button" disabled>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+              Reorganizar
+            </button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Monte o pedido</h3>
+          <p class="hint">Tudo por toque: cor, numeração e letras. Depois confira a mensagem e envie.</p>
+
+          <label class="f" id="cor-label">Cor do chinelo</label>
+          <div class="swatches" id="swatches" role="group" aria-labelledby="cor-label"></div>
+
+          <label class="f" id="num-label">Numeração</label>
+          <div class="seg" id="sizes" role="group" aria-labelledby="num-label"></div>
+
+          <label class="f" for="nome-tiras">Nome ou iniciais nas tiras <span style="color:var(--muted);font-weight:400">(opcional)</span></label>
+          <input class="field" id="nome-tiras" type="text" autocapitalize="characters" autocomplete="off" spellcheck="false" maxlength="20" placeholder="Ex.: JULIA" />
+          <p class="hint-sm">Letras de A a Z, na ordem em que vão na tira. Acabamento das letras:</p>
+          <div class="seg" id="finish-seg" role="group" aria-label="Acabamento da letra">
+            <button type="button" data-finish="strass" aria-pressed="true">Strass · P274</button>
+            <button type="button" data-finish="dourado" aria-pressed="false">Dourado · P275</button>
+            <button type="button" data-finish="prata" aria-pressed="false">Prata · P276</button>
+          </div>
+
+          <label class="f">Selecionados</label>
+          <div id="sel-area"></div>
+
+          <label class="f" for="nome">Seu nome <span style="color:var(--muted);font-weight:400">(opcional)</span></label>
+          <input class="field" id="nome" type="text" placeholder="Como podemos te chamar?" autocomplete="name" />
+
+          <label class="f" for="obs">Observações <span style="color:var(--muted);font-weight:400">(opcional)</span></label>
+          <textarea class="field" id="obs" placeholder="Ex.: quero os pins bem juntinhos perto do logo, é para presente…"></textarea>
+
+          <div class="preview">
+            <h4>Mensagem que será enviada</h4>
+            <div class="bubble" id="preview"></div>
+          </div>
+
+          <div class="error" id="error" role="alert"></div>
+
+          <div class="form-actions">
+            <button class="btn btn-wa" id="send" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M8.5 10.5c.5 2 3 4.5 5 5l1.5-1.5 2.5 1c-.3 1.6-1.6 2.5-3.2 2.2-3.9-.7-7.3-4.1-8-8C5.9 7.6 6.8 6.3 8.5 6l1 2.5z" fill="currentColor" stroke="none"/></svg>
+              Enviar pedido pelo WhatsApp
+            </button>
+            <button class="btn btn-ghost btn-img" id="share-order" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>
+              Mandar a imagem da simulação
+            </button>
+            <button class="copy-btn" id="copy" type="button">Copiar a mensagem</button>
+            <p class="fine">O botão verde abre a conversa com a K&amp;L com o pedido já escrito, incluindo em qual pé e em que ordem fica cada pin. Para mandar também a foto da simulação numerada, toque em <b>Mandar a imagem da simulação</b> e escolha a conversa da K&amp;L no WhatsApp. Valores, prazo e entrega são combinados por lá.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="duvidas" style="padding-top:8px">
+    <div class="wrap">
+      <h2 style="text-align:center">Dúvidas <em>frequentes</em></h2>
+      <div class="faq">
+        <details>
+          <summary>Como escolho os pins?</summary>
+          <p>Toque nas fotos dos pins no catálogo aqui da página — são mais de 270 modelos por tema, cada um com seu código (P01 a P276). Você pode buscar pelo nome, filtrar por tema e ajustar a quantidade de cada pin. O catálogo completo também está no Instagram, em três partes.</p>
+        </details>
+        <details>
+          <summary>A simulação é igual ao chinelo pronto?</summary>
+          <p>É uma simulação ilustrativa para você visualizar a cor e os pins nas tiras. A posição final de cada pin é combinada com a K&amp;L na montagem, do jeitinho que você preferir.</p>
+        </details>
+        <details>
+          <summary>Posso colocar meu nome no chinelo?</summary>
+          <p>Pode: há letras de A a Z em strass (P274), dourado (P275) e prata (P276). Selecione as letras no montador e elas aparecem na simulação e na mensagem do pedido.</p>
+        </details>
+        <details>
+          <summary>E se a cor ou o tamanho que eu quero não estiver na lista?</summary>
+          <p>Escolha “Outra cor” ou “Outro tamanho” e conte no WhatsApp o que você procura — a disponibilidade é confirmada por lá.</p>
+        </details>
+        <details>
+          <summary>Quanto custa e qual é o prazo?</summary>
+          <p>Como cada par é montado sob encomenda, valor, prazo e forma de entrega são confirmados no WhatsApp ao fechar o pedido.</p>
+        </details>
+        <details>
+          <summary>Onde fica a K&amp;L?</summary>
+          <p>Em Artur Nogueira. Acompanhe as novidades e o catálogo completo no Instagram <a href="https://www.instagram.com/kl.chinelos.personalizados" target="_blank" rel="noopener">@kl.chinelos.personalizados</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="logo.jpg?v=6" alt="Logo K&L Havaianas Personalizadas" />
+    <div class="name">K&amp;L · Havaianas Personalizadas</div>
+    <p>Feitas com carinho, sob encomenda · Artur Nogueira</p>
+    <div class="foot-links">
+      <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/kl.chinelos.personalizados" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+        @kl.chinelos.personalizados
+      </a>
+      <a class="btn btn-rose btn-sm" href="#catalogo">Escolher pins</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" id="mobile-bar">
+  <span class="bar-thumbs" id="bar-thumbs" aria-hidden="true" hidden></span>
+  <div class="count"><b id="bar-count">Nenhum pin ainda</b><span id="bar-sub">toque nos pins do catálogo</span></div>
+  <a class="btn btn-rose" href="#montar" id="bar-cta">Ver simulação</a>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* KL simulação: geometria e SVG do par (sem dependência do DOM) */
+var KLScene = (function(){
+  "use strict";
+  var VB_W = 640, VB_H = 720;
+  // sola do pé direito, coordenadas locais (y para baixo, dedão à esquerda/medial)
+  var SOLE = "M-24,-300 C40,-306 100,-274 112,-206 C122,-148 116,-84 108,-24 C100,30 98,96 100,164 C103,248 64,302 2,304 C-60,306 -98,254 -96,178 C-94,122 -70,72 -62,22 C-54,-32 -98,-98 -108,-172 C-118,-248 -86,-296 -24,-300 Z";
+  var POST = [-30,-206];
+  var ARMS_LOCAL = [ // [end, control]
+    [[108,14],[72,-152]],   // lateral
+    [[-78,20],[-106,-122]]  // medial
+  ];
+  var SIZE_SCALE = {"33/34":0.90,"35/36":0.94,"37/38":0.98,"39/40":1.02,"41/42":1.06,"43/44":1.10,"45/46":1.13};
+  var PIN_R = 21.5;
+
+  function feet(size){
+    var g = 0.86*(SIZE_SCALE[size]||1);
+    return [
+      {name:"L", cx:186, cy:372, rot:-6, sx:-1, g:g},
+      {name:"R", cx:454, cy:372, rot:6, sx:1, g:g}
+    ];
+  }
+  function mat(f){
+    var a = f.rot*Math.PI/180, c=Math.cos(a), s=Math.sin(a);
+    // M = T * R * S
+    return [c*f.sx*f.g, s*f.sx*f.g, -s*f.g, c*f.g, f.cx, f.cy];
+  }
+  function apply(m,p){ return [m[0]*p[0]+m[2]*p[1]+m[4], m[1]*p[0]+m[3]*p[1]+m[5]]; }
+  function quad(p0,c,p1,t){ var u=1-t; return [u*u*p0[0]+2*u*t*c[0]+t*t*p1[0], u*u*p0[1]+2*u*t*c[1]+t*t*p1[1]]; }
+
+  // 4 braços: 0 dir-lateral, 1 esq-lateral, 2 dir-medial, 3 esq-medial
+  function arms(size){
+    var F = feet(size), out = [];
+    [[1,0],[0,0],[1,1],[0,1]].forEach(function(fa){
+      var f = F[fa[0]], m = mat(f), al = ARMS_LOCAL[fa[1]];
+      var pts=[], len=[0], N=48;
+      for(var i=0;i<=N;i++){ var p=apply(m, quad(POST, al[1], al[0], i/N)); pts.push(p); if(i) len.push(len[i-1]+Math.hypot(p[0]-pts[i-1][0], p[1]-pts[i-1][1])); }
+      out.push({foot:f.name, side:fa[1]?"medial":"lateral", pts:pts, len:len, total:len[N]});
+    });
+    return out;
+  }
+  function pointAt(arm,u){
+    var d = u*arm.total, L=arm.len, i=1;
+    while(i<L.length-1 && L[i]<d) i++;
+    var t = (d-L[i-1])/((L[i]-L[i-1])||1), a=arm.pts[i-1], b=arm.pts[i];
+    return [a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t, Math.atan2(b[1]-a[1], b[0]-a[0])];
+  }
+  function nearest(armsArr, x, y){
+    var best=null;
+    armsArr.forEach(function(arm,ai){
+      for(var i=0;i<arm.pts.length;i++){
+        var p=arm.pts[i], d=Math.hypot(p[0]-x,p[1]-y);
+        if(!best||d<best.d) best={d:d, arm:ai, u:arm.len[i]/arm.total};
+      }
+    });
+    if(best) best.u=Math.max(U_MIN,Math.min(U_MAX,best.u));
+    return best;
+  }
+  var U_MIN=0.2, U_MAX=0.95;
+
+  // distribui instâncias: automáticas em rodízio pelos 4 braços, as arrastadas ficam onde a pessoa pôs
+  function layout(items, custom, size){
+    var A = arms(size), per=[[],[],[],[]], placed=[];
+    var autos = items.filter(function(it){ return !custom[it.key]; });
+    // letras ficam juntas e na ordem (para formar nomes): tira de fora do pé direito, depois do esquerdo
+    var letters = autos.filter(function(it){ return it.kind==="letter"; });
+    letters.forEach(function(it,i){ per[i<7?0:(i<14?1:(i%2?2:3))].push(it); });
+    // pins: sempre na tira com menos itens (ordem: fora esq., dentro dir., dentro esq., fora dir.)
+    autos.filter(function(it){ return it.kind!=="letter"; }).forEach(function(it){
+      var best=1;
+      [1,2,3,0].forEach(function(ai){ if(per[ai].length<per[best].length) best=ai; });
+      per[best].push(it);
+    });
+    var R = PIN_R, note=false;
+    per.forEach(function(list, ai){
+      var n=list.length; if(!n) return;
+      var arm=A[ai], usable=(U_MAX-U_MIN)*arm.total;
+      var step = Math.min(2*R+5, usable/n);
+      if(step < 2*R*0.8) note=true;
+      var span = step*(n-1), mid = U_MIN*arm.total + usable*0.52;
+      var start = Math.max(U_MIN*arm.total+step/2*0.2, Math.min(mid-span/2, U_MAX*arm.total-span));
+      list.forEach(function(it,k){
+        var p = pointAt(arm, (start+k*step)/arm.total);
+        placed.push({item:it, arm:ai, u:(start+k*step)/arm.total, x:p[0], y:p[1], r:Math.min(R, step/2+1.5)});
+      });
+    });
+    items.forEach(function(it){
+      var c=custom[it.key]; if(!c) return;
+      var p=pointAt(A[c.arm], c.u);
+      placed.push({item:it, arm:c.arm, u:c.u, x:p[0], y:p[1], r:R, custom:true});
+    });
+    // ordem de desenho: de cima para baixo
+    placed.sort(function(a,b){ return a.y-b.y; });
+    // numeração: pé esquerdo (fora, dentro), depois pé direito (fora, dentro); em cada tira, do pino do dedo para a ponta
+    var groups=[[1,"L","fora"],[3,"L","dentro"],[0,"R","fora"],[2,"R","dentro"]].map(function(g){
+      return {arm:g[0], foot:g[1], strap:g[2], pins:placed.filter(function(p){ return p.arm===g[0]; }).sort(function(a,b){ return a.u-b.u; })};
+    });
+    var n=0; groups.forEach(function(g){ g.pins.forEach(function(p){ p.n=++n; }); });
+    return {pins:placed, arms:A, crowded:note, groups:groups};
+  }
+
+  function hexToRgb(h){ h=h.replace("#",""); return [parseInt(h.substr(0,2),16),parseInt(h.substr(2,2),16),parseInt(h.substr(4,2),16)]; }
+  function rgb(c){ return "rgb("+c.map(function(v){return Math.round(Math.max(0,Math.min(255,v)));}).join(",")+")"; }
+  function shade(h,k){ var c=hexToRgb(h); return rgb(k<0? c.map(function(v){return v*(1+k);}) : c.map(function(v){return v+(255-v)*k;})); }
+  function lum(h){ var c=hexToRgb(h); return (0.299*c[0]+0.587*c[1]+0.114*c[2])/255; }
+
+  function tile(code){
+    var part = code<=144?1:2, i = code<=144?code-1:code-145;
+    return {part:part, sx:(i%16)*240, sy:Math.floor(i/16)*240};
+  }
+  var ZOOM=1.28;
+
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+
+  // opts: {color:{name,base,strap}, size, items, custom, atlas:function(part)->url, pinHref:function(code)->url|null (download), dark:bool, selectedKey}
+  function svg(opts){
+    var base = opts.color.base || "#f4f4f2", metal = !!opts.color.metal;
+    var strap = opts.color.strap || base;
+    var L = lum(base), dk = L>0.85 ? 0.10 : 0.16;
+    var side = shade(base,-0.22), rim = L>0.8 ? "rgba(90,50,60,.28)" : shade(base,-0.32);
+    var lay = layout(opts.items, opts.custom||{}, opts.size);
+    var F = feet(opts.size), o=[];
+    o.push('<defs>');
+    if(!metal) o.push('<linearGradient id="kl-top" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="'+shade(base,0.10)+'"/><stop offset=".55" stop-color="'+base+'"/><stop offset="1" stop-color="'+shade(base,-dk*0.6)+'"/></linearGradient>');
+    else {
+      o.push('<linearGradient id="kl-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e7b8"/><stop offset=".35" stop-color="#d4b061"/><stop offset=".6" stop-color="#f1dca0"/><stop offset="1" stop-color="#a9822f"/></linearGradient>');
+    }
+    o.push('<linearGradient id="kl-strap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="'+shade(strap,-0.10)+'"/><stop offset=".5" stop-color="'+shade(strap,0.12)+'"/><stop offset="1" stop-color="'+shade(strap,-0.14)+'"/></linearGradient>');
+    o.push('<pattern id="kl-grain" width="16" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)"><ellipse cx="4" cy="3" rx="2.6" ry="1.2" fill="'+(L>0.6?"rgba(80,40,50,.07)":"rgba(255,255,255,.07)")+'"/><ellipse cx="12" cy="8.5" rx="2.6" ry="1.2" fill="'+(L>0.6?"rgba(80,40,50,.07)":"rgba(255,255,255,.07)")+'"/></pattern>');
+    o.push('<radialGradient id="kl-floor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="rgba(60,20,35,.28)"/><stop offset="1" stop-color="rgba(60,20,35,0)"/></radialGradient>');
+    o.push('<filter id="kl-psh" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/><feOffset dy="2.5" result="b"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>');
+    o.push('<linearGradient id="kl-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e6b0"/><stop offset=".45" stop-color="#c9a24d"/><stop offset=".7" stop-color="#f3dca0"/><stop offset="1" stop-color="#9c7630"/></linearGradient>');
+    o.push('<linearGradient id="kl-silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c3cbd2"/><stop offset="1" stop-color="#8d979f"/></linearGradient>');
+    o.push('<radialGradient id="kl-strass" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#e9eef3"/><stop offset="1" stop-color="#9aa6b1"/></radialGradient>');
+    lay.pins.forEach(function(p,i){ o.push('<clipPath id="kl-c'+i+'"><circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="'+(p.r-1.6).toFixed(1)+'"/></clipPath>'); });
+    o.push('</defs>');
+
+    F.forEach(function(f){
+      var m = mat(f), mt='matrix('+m.map(function(v){return +v.toFixed(4);}).join(' ')+')';
+      // sombra no chão
+      var c = apply(m,[0,20]);
+      o.push('<ellipse cx="'+c[0].toFixed(1)+'" cy="'+(c[1]+14).toFixed(1)+'" rx="'+(128*f.g).toFixed(1)+'" ry="'+(318*f.g).toFixed(1)+'" fill="url(#kl-floor)" transform="rotate('+f.rot+' '+c[0].toFixed(1)+' '+(c[1]+14).toFixed(1)+')"/>');
+      o.push('<g transform="'+mt+'">');
+      // lateral da sola (espessura)
+      o.push('<path d="'+SOLE+'" transform="translate(0,11)" fill="'+side+'"/>');
+      o.push('<path d="'+SOLE+'" transform="translate(0,5)" fill="'+shade(base,-0.12)+'"/>');
+      // topo
+      o.push('<path d="'+SOLE+'" fill="url(#kl-top)" stroke="'+rim+'" stroke-width="2.2"/>');
+      o.push('<path d="'+SOLE+'" fill="url(#kl-grain)"/>');
+      // borda elevada
+      o.push('<path d="'+SOLE+'" transform="scale(.93 .955)" fill="none" stroke="'+(L>0.5?"rgba(255,255,255,.55)":"rgba(255,255,255,.12)")+'" stroke-width="3"/>');
+      o.push('<path d="'+SOLE+'" transform="scale(.93 .955) translate(0,2)" fill="none" stroke="rgba(70,30,40,.10)" stroke-width="2"/>');
+      // tiras: sombra, corpo, brilho
+      ARMS_LOCAL.forEach(function(al){
+        var d='M'+POST[0]+','+POST[1]+' Q'+al[1][0]+','+al[1][1]+' '+al[0][0]+','+al[0][1];
+        o.push('<path d="'+d+'" transform="translate(3,9)" fill="none" stroke="rgba(60,20,35,.22)" stroke-width="30" stroke-linecap="round"/>');
+        o.push('<path d="'+d+'" fill="none" stroke="'+shade(strap,-0.22)+'" stroke-width="33" stroke-linecap="round"/>');
+        o.push('<path d="'+d+'" fill="none" stroke="'+(metal?"url(#kl-gold)":strap)+'" stroke-width="28" stroke-linecap="round"/>');
+        o.push('<path d="'+d+'" fill="none" stroke="rgba(255,255,255,'+(L>0.8?.55:.22)+')" stroke-width="7" stroke-linecap="round" transform="translate(-2,-3)"/>');
+        o.push('<path d="'+d+'" fill="none" stroke="rgba(60,20,35,.10)" stroke-width="20" stroke-linecap="round" stroke-dasharray="1.5 7"/>');
+        // ponta presa na sola
+        o.push('<ellipse cx="'+al[0][0]+'" cy="'+(al[0][1]+3)+'" rx="13" ry="8" fill="'+shade(strap,-0.25)+'" opacity=".8"/>');
+      });
+      // pino central
+      o.push('<circle cx="'+POST[0]+'" cy="'+(POST[1]+5)+'" r="17" fill="rgba(60,20,35,.25)"/>');
+      o.push('<circle cx="'+POST[0]+'" cy="'+POST[1]+'" r="16" fill="'+shade(strap,-0.12)+'"/>');
+      o.push('<circle cx="'+POST[0]+'" cy="'+POST[1]+'" r="10" fill="'+(metal?"url(#kl-gold)":shade(strap,0.08))+'"/>');
+      o.push('</g>');
+    });
+
+    var badges=[];
+    lay.pins.forEach(function(p,i){
+      var it=p.item, x=p.x.toFixed(1), y=p.y.toFixed(1), r=p.r;
+      var sel = opts.selectedKey===it.key;
+      o.push('<g class="kl-pin" data-key="'+esc(it.key)+'" filter="url(#kl-psh)" style="cursor:grab">');
+      o.push('<circle cx="'+x+'" cy="'+y+'" r="'+(r+9).toFixed(1)+'" fill="rgba(0,0,0,0)"/>');
+      o.push('<circle cx="'+x+'" cy="'+y+'" r="'+r.toFixed(1)+'" fill="url(#kl-gold)"/>');
+      if(it.kind==="pin"){
+        var t=tile(it.code), w=240/ZOOM, off=(240-w)/2;
+        var href = opts.pinHref ? opts.pinHref(it.code) : null;
+        o.push('<g clip-path="url(#kl-c'+i+')">');
+        if(href){
+          o.push('<image href="'+href+'" x="'+(p.x-r).toFixed(1)+'" y="'+(p.y-r).toFixed(1)+'" width="'+(2*r).toFixed(1)+'" height="'+(2*r).toFixed(1)+'" preserveAspectRatio="xMidYMid slice"/>');
+        } else {
+          o.push('<svg x="'+(p.x-r).toFixed(1)+'" y="'+(p.y-r).toFixed(1)+'" width="'+(2*r).toFixed(1)+'" height="'+(2*r).toFixed(1)+'" viewBox="'+(t.sx+off).toFixed(1)+' '+(t.sy+off).toFixed(1)+' '+w.toFixed(1)+' '+w.toFixed(1)+'"><image href="'+opts.atlas(t.part)+'" width="3840" height="2160"/></svg>');
+        }
+        o.push('</g>');
+        // brilho de esmalte
+        o.push('<ellipse cx="'+(p.x-r*0.3).toFixed(1)+'" cy="'+(p.y-r*0.38).toFixed(1)+'" rx="'+(r*0.45).toFixed(1)+'" ry="'+(r*0.22).toFixed(1)+'" fill="rgba(255,255,255,.22)" transform="rotate(-25 '+(p.x-r*0.3).toFixed(1)+' '+(p.y-r*0.38).toFixed(1)+')"/>');
+      } else {
+        var fill = it.finish==="prata" ? "url(#kl-silver)" : it.finish==="dourado" ? "url(#kl-gold)" : "url(#kl-strass)";
+        var ink = it.finish==="prata" ? "#39424a" : it.finish==="dourado" ? "#5c4310" : "#6b5a1e";
+        o.push('<circle cx="'+x+'" cy="'+y+'" r="'+(r-1.6).toFixed(1)+'" fill="'+fill+'"/>');
+        if(it.finish==="strass"){
+          for(var k=0;k<10;k++){ var a=k/10*Math.PI*2; o.push('<circle cx="'+(p.x+Math.cos(a)*r*0.78).toFixed(1)+'" cy="'+(p.y+Math.sin(a)*r*0.78).toFixed(1)+'" r="'+(r*0.12).toFixed(1)+'" fill="#fff" stroke="rgba(120,130,140,.6)" stroke-width=".8"/>'); }
+        }
+        o.push('<text x="'+x+'" y="'+(p.y+r*0.36).toFixed(1)+'" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="700" font-size="'+(r*1.15).toFixed(1)+'" fill="'+ink+'">'+esc(it.letter)+'</text>');
+      }
+      if(sel) o.push('<circle cx="'+x+'" cy="'+y+'" r="'+(r+3.5).toFixed(1)+'" fill="none" stroke="#c65d7c" stroke-width="2.5" stroke-dasharray="5 3"/>');
+      if(opts.numbers && p.n){
+        // número para fora da tira (lado oposto ao centro do pé)
+        var fx = p.arm===1||p.arm===3 ? 186 : 454, dir = p.arm<2 ? (p.x>=fx?1:-1) : (p.x>=fx?1:-1);
+        var bx=p.x+dir*(r*0.95+2), by=p.y-r*0.75, br=p.n>9?10.5:9;
+        badges.push('<circle cx="'+bx.toFixed(1)+'" cy="'+by.toFixed(1)+'" r="'+br+'" fill="#a84363" stroke="#fff" stroke-width="2"/>');
+        badges.push('<text x="'+bx.toFixed(1)+'" y="'+(by+4.2).toFixed(1)+'" text-anchor="middle" font-family="Jost, Arial, sans-serif" font-weight="700" font-size="'+(p.n>9?11:12)+'" fill="#fff">'+p.n+'</text>');
+      }
+      o.push('</g>');
+    });
+    if(badges.length) o.push('<g class="kl-nums" pointer-events="none">'+badges.join("")+'</g>');
+    return {svg:o.join(""), layout:lay};
+  }
+
+  return {svg:svg, layout:layout, arms:arms, nearest:nearest, tile:tile, ZOOM:ZOOM, VB_W:VB_W, VB_H:VB_H};
+})();
+</script>
+<script>
+(function(){
+  "use strict";
+  var WA = "https://wa.me/5519974089124";
+  // [tema, [[codigo, nome], ...]] — catálogo K&L (Instagram, partes 1 a 3)
+  var THEMES = [["Sorte e fé",[[1,"Trevo da sorte verde"],[2,"Nossa Senhora azul"],[3,"Anjo dourado com strass"]]],["Flores",[[4,"Rosa vermelha"]]],["Frutinhas",[[5,"Morango pequeno"],[6,"Caju"],[7,"Melancia"],[8,"Morango grande"],[9,"Laranja"],[10,"Pimenta"],[11,"Limão"]]],["Cerejas",[[12,"Cristal grande"],[13,"Cristal pequeno"],[14,"Glitter vermelha"],[15,"Lisa vermelha"]]],["Fundo do mar",[[16,"Golfinho dourado"],[17,"Cavalo-marinho azul"],[18,"Golfinho azul"],[19,"Cavalo-marinho rosa"]]],["Gatinha",[[20,"Rosto, laço vermelho"],[21,"Com morango"],[22,"Com uva roxa"]]],["Vaquinhas",[[23,"Vaquinha rosa"],[24,"Vaquinha fofa"]]],["Natureza",[[25,"Abelha com strass"]]],["Coroas e proteção",[[26,"Coroa branca strass"],[27,"Mão de Hamsa azul"],[28,"Infinito dourado"],[29,"Mini coroa dourada"]]],["Búzios",[[30,"Búzio azul"],[31,"Búzio branco"],[32,"Búzio rosa"]]],["Meninas poderosas",[[33,"Docinho"],[34,"Florzinha"],[35,"Lindinha"]]],["Ratinha",[[36,"Preta, laço vermelho"],[37,"Strass, laço vermelho"],[38,"Strass, laço rosa"],[39,"Luvinha branca"],[40,"Laço de bolinhas"]]],["Personagens",[[41,"Herói morcego"],[42,"Silhueta rosa"],[43,"Herói azul"],[44,"Esponja amarela"],[45,"Angel rosa"],[46,"Angel, rosto"],[47,"Stitch azul"],[48,"Stitch, rosto"],[49,"Stitch rosa"],[50,"Stitch lilás"]]],["Magia",[[51,"Bruxa castanha"],[52,"Bruxo ruivo"],[53,"Coruja branca"]]],["Olho grego",[[54,"Folha azul escuro"],[55,"Redondo azul"],[56,"Folha azul claro"],[57,"Folha rosa"],[58,"Redondo rosa"]]],["Drinks",[[59,"Canecas de cerveja"],[60,"Copo de cerveja"],[61,"Garrafa e copo"],[62,"Drink verde"]]],["Aves",[[63,"Tucano colorido"],[64,"Arara azul e amarela"],[65,"Tucano preto"],[66,"Arara vermelha"],[67,"Arara amarela"]]],["Praia",[[68,"Coco guarda-sol"],[69,"Coqueiro"],[70,"Coco fatia rosa"],[71,"Coco flor rosa"]]],["Doces",[[72,"Bubble tea"],[73,"Donut rosa"],[74,"Sorvete rosa"]]],["Libélulas de cristal",[[75,"Marrom"],[76,"Azul royal"],[77,"Verde"],[78,"Lilás"],[79,"Azul claro"],[80,"Amarela"]]],["Sóis",[[81,"Sol de óculos"],[82,"Sol sorrindo"]]],["Patinhas",[[83,"Rosa claro"],[84,"Lilás"],[85,"Branca"]]],["Botões",[[86,"Oncinha rosa"],[87,"Azul turquesa glitter"]]],["Âncoras",[[88,"Rosa"],[89,"Dourada"],[90,"Vermelha"],[91,"Rosé"],[92,"Turquesa"],[93,"Cobre"]]],["Borboletas glitter",[[94,"Turquesa"],[95,"Rosa"],[96,"Vermelha"],[97,"Preta e cobre"],[98,"Branca"]]],["Borboletas de strass",[[99,"Azul"],[100,"Cristal"],[101,"Pink"],[102,"Branca e rosa"],[103,"Rosa e azul"],[104,"Amarela e laranja"]]],["Cauda de sereia",[[105,"Branca glitter"],[106,"Azul glitter"],[107,"Rosa glitter"],[108,"Verde glitter"],[109,"Azul"]]],["Academia",[[110,"Halter dourado"],[111,"Kettlebell dourado"],[112,"Halter preto"],[113,"Kettlebell preto"],[114,"Halter prata"],[115,"Kettlebell prata"]]],["Tartarugas metalizadas",[[116,"Turquesa"],[117,"Marrom"],[118,"Azul"],[119,"Cobre"],[120,"Rosa"],[121,"Prata"],[122,"Vermelha"],[123,"Rosé"]]],["Tartarugas de strass",[[124,"Dourada lisa"],[125,"Cristal"],[126,"Turquesa strass"]]],["Conchas grandes",[[127,"Rosa"],[128,"Pérola dourada"],[129,"Pérola rosé"],[130,"Azul"],[131,"Marrom"],[132,"Dourada"],[133,"Cobre"],[134,"Vermelha"]]],["Conchas pequenas",[[135,"Pérola"],[136,"Branca e dourada"],[137,"Rosa"],[138,"Azul escuro"],[139,"Vermelha"],[140,"Turquesa"],[141,"Marrom"]]],["Conchas de strass",[[142,"Azul turquesa strass"],[143,"Azul lisa"],[144,"Lilás strass"],[145,"Dourada strass"],[146,"Pink glitter"],[147,"Dourada escura"],[148,"Branca"],[149,"Verde lisa"],[150,"Branca strass"],[151,"Verde strass"],[152,"Vermelha strass"],[153,"Rosa strass"]]],["Corações especiais",[[154,"Vermelho"],[155,"Roxo glitter"],[156,"Strass"],[157,"Arco-íris"]]],["Corações metalizados",[[158,"Preto"],[159,"Cobre"],[160,"Turquesa"],[161,"Vermelho"],[162,"Rosa"],[163,"Rosé"],[164,"Azul"],[165,"Dourado"]]],["Corações glitter",[[166,"Rosé"],[167,"Coral"],[168,"Turquesa"],[169,"Rosa"],[170,"Marrom"]]],["Love",[[171,"Dourado"],[172,"Azul"],[173,"Prata"]]],["Pontos de luz",[[174,"Turquesa"],[175,"Preto"],[176,"Furtacor"],[177,"Lilás"],[178,"Vermelho"],[179,"Amarelo"],[180,"Azul claro"],[181,"Verde"],[182,"Rosa"],[183,"Âmbar"],[184,"Laranja"]]],["Flores de hibisco",[[185,"Verde strass"],[186,"Azul"],[187,"Rosa"],[188,"Branca"],[189,"Cerejeira rosa"],[190,"Branca, centro azul"],[191,"Branca, centro rosa"]]],["Cerejeira e girassol",[[192,"Cerejeira rosa"],[193,"Cerejeira pérola"],[194,"Cerejeira branca"],[195,"Margarida branca"],[196,"Girassol amarelo"],[197,"Flor branca strass"]]],["Flores de cristal",[[198,"Vermelha"],[199,"Amarela"],[200,"Preta"],[201,"Azul claro"],[202,"Rosé"],[203,"Azul escuro"],[204,"Verde escuro"],[205,"Verde claro"],[206,"Azul royal"],[207,"Rosa"]]],["Flores metalizadas",[[208,"Rosé"],[209,"Vermelha"],[210,"Turquesa"],[211,"Rosa"]]],["Estrelas-do-mar strass",[[212,"Azul royal"],[213,"Rosa"],[214,"Turquesa grande"],[215,"Cristal"],[216,"Turquesa"]]],["Estrelas-do-mar coloridas",[[217,"Rosa glitter"],[218,"Dourada"],[219,"Branca"],[220,"Dourada pequena"],[221,"Verde"],[222,"Azul"]]],["Estrelas-do-mar glitter",[[223,"Rosé"],[224,"Dourada"],[225,"Turquesa"],[226,"Cobre"],[227,"Azul"],[228,"Cobre"],[229,"Rosé"],[230,"Vermelha"],[231,"Turquesa"]]],["Estrelas-do-mar pérola",[[232,"Pérola grande"],[233,"Azul escuro"],[234,"Pérola"]]],["Fé glitter",[[235,"Marrom glitter"],[236,"Branca"],[237,"Dourada glitter"],[238,"Vermelha glitter"],[239,"Verde glitter"],[240,"Azul glitter"],[241,"Preta"]]],["Fé metalizada",[[242,"Cobre"],[243,"Dourada"],[244,"Azul"],[245,"Prata"]]],["Logo colorida",[[246,"Azul claro"],[247,"Azul turquesa"],[248,"Azul royal"],[249,"Amarela"],[250,"Vermelha"],[251,"Pink"],[252,"Rosa forte"],[253,"Verde água"],[254,"Azul petróleo"],[255,"Azul céu"],[256,"Amarelo neon"],[257,"Preta"],[258,"Branca"],[259,"Rosa claro"]]],["Logo verde",[[260,"Verde"],[261,"Verde claro"]]],["Logo metalizada",[[262,"Azul"],[263,"Roxa"],[264,"Pink"],[265,"Rosé escuro"],[266,"Dourada clara"],[267,"Dourada"],[268,"Turquesa"],[269,"Furtacor"],[270,"Rosa claro"],[271,"Cobre"],[272,"Laranja"],[273,"Verde dourada"]]]];
+  var COLORS = [
+    ["Branco","#f4f4f2","#e9e9e6"],["Preto","#26262a","#17171a"],["Rosa claro","#f6cdd8","#f0b3c4"],
+    ["Pink","#e75480","#d63d6e"],["Vermelho","#c62f3b","#a82430"],["Lilás","#c3a6d9","#ac8ac6"],
+    ["Azul claro","#9fc8e8","#7fb2dc"],["Azul marinho","#27406e","#1b2f52"],["Turquesa","#2bb3a3","#1f9688"],
+    ["Verde","#3e9e5f","#2f834c"],["Amarelo","#f2c531","#e0ae14"],["Laranja","#f07f2e","#d96a1c"],
+    ["Nude","#e3c3a8","#d1ab8a"],["Dourado","#c9a24d","#b08a3e"],["Outra cor",null,null]
+  ];
+  var SIZES = ["33/34","35/36","37/38","39/40","41/42","43/44","45/46","Outro tamanho"];
+  var FINISH_CODE = {strass:"P274", dourado:"P275", prata:"P276"};
+
+  var words = ["patinhas","borboletas","conchas","cerejas","olho grego","caudas de sereia","pontos de luz","letras A–Z","hibiscos","tartarugas","corações","fé"];
+  var track = document.getElementById("ribbon"), rh = "";
+  for (var r=0;r<2;r++) words.forEach(function(w){ rh += "<span>"+w+"</span>"; });
+  track.innerHTML = rh;
+
+  function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+  function norm(s){ return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""); }
+  function codeLabel(c){ return "P"+(c<10?"0"+c:c); }
+  // sprite: atlas 16 colunas; parte 1 = P1–P144 (9 linhas), parte 2 = P145–P273 (9 linhas)
+  // Referências estáticas e explícitas (não montar o caminho dinamicamente):
+  // assim a exportação/compactação da página encontra e inclui as duas
+  // imagens dos pins junto com o HTML.
+  var PIN_ATLAS = {1:"pins-1.webp?v=6", 2:"pins-2.webp?v=6"};
+  function spriteStyle(c){
+    var part = c<=144 ? 1 : 2, i = c<=144 ? c-1 : c-145;
+    var col=i%16, row=Math.floor(i/16);
+    return 'background-image:url('+PIN_ATLAS[part]+');background-size:1600% 900%;background-position:'+
+      (col/15*100)+"% "+(row/8*100)+"%";
+  }
+
+  var pinInfo = {}; // code -> {name, theme}
+  THEMES.forEach(function(t){ t[1].forEach(function(p){ pinInfo[p[0]]={name:p[1],theme:t[0]}; }); });
+
+  // state
+  var selected = new Map(); // id -> {kind:'pin'|'letter', code, label, detail, qty, finish}
+  var color = COLORS[0], size = "37/38", finish = "strass";
+  var searchQ = "", themeFilter = "", onlySelected = false;
+
+  var toastEl = document.getElementById("toast"), toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg; toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){ toastEl.classList.remove("show"); },2600);
+  }
+
+  /* ---------- catalog ---------- */
+  var catalogEl=document.getElementById("catalog");
+  var themeSel=document.getElementById("theme-filter");
+  themeSel.innerHTML='<option value="">Todos os temas</option>'+THEMES.map(function(t){
+    return '<option value="'+esc(t[0])+'">'+esc(t[0])+' ('+t[1].length+')</option>';
+  }).join("");
+
+  var cardByCode={};
+  THEMES.forEach(function(t){
+    var sec=document.createElement("div");
+    sec.className="theme"; sec.setAttribute("data-theme",t[0]);
+    var first=t[1][0][0], last=t[1][t[1].length-1][0];
+    sec.innerHTML='<div class="theme-head"><h3>'+esc(t[0])+'</h3>'+
+      '<span class="range">'+codeLabel(first)+(last>first?" – "+codeLabel(last):"")+'</span>'+
+      '<span class="sel-n" data-sel-n></span></div><div class="pin-grid"></div>';
+    var grid=sec.querySelector(".pin-grid");
+    t[1].forEach(function(p){
+      var code=p[0], name=p[1];
+      var card=document.createElement("div");
+      card.className="pin-card"; card.setAttribute("data-code",code);
+      card.innerHTML=
+        '<span class="pin-check" aria-hidden="true">✓</span>'+
+        '<button type="button" class="pin-main" aria-pressed="false" aria-label="Selecionar pin '+codeLabel(code)+' '+esc(name)+' ('+esc(t[0])+')">'+
+          '<span class="pin-photo" style="display:block;'+spriteStyle(code)+'" role="img" aria-label="Foto do pin '+esc(name)+'"></span>'+
+          '<span class="pin-meta" style="display:block"><span class="code">'+codeLabel(code)+'</span>'+
+          '<span class="name">'+esc(name)+'</span></span>'+
+        '</button>'+
+        '<div class="pin-qty"><button type="button" data-dec aria-label="Diminuir quantidade do pin '+codeLabel(code)+'">−</button>'+
+        '<output aria-label="Quantidade">1</output>'+
+        '<button type="button" data-inc aria-label="Aumentar quantidade do pin '+codeLabel(code)+'">+</button></div>';
+      card.querySelector(".pin-main").addEventListener("click",function(){ togglePin(code); });
+      card.querySelector("[data-inc]").addEventListener("click",function(){ changeQty("P"+code,1); });
+      card.querySelector("[data-dec]").addEventListener("click",function(){ changeQty("P"+code,-1); });
+      grid.appendChild(card);
+      cardByCode[code]=card;
+    });
+    catalogEl.appendChild(sec);
+  });
+
+  function applyFilter(){
+    var q=norm(searchQ.trim()), visible=0;
+    document.querySelectorAll(".theme").forEach(function(sec){
+      var theme=sec.getAttribute("data-theme"), any=false, selN=0;
+      sec.querySelectorAll(".pin-card").forEach(function(card){
+        var code=+card.getAttribute("data-code"), info=pinInfo[code];
+        var isSel=selected.has("P"+code);
+        if(isSel) selN++;
+        var ok=true;
+        if(themeFilter && theme!==themeFilter) ok=false;
+        if(onlySelected && !isSel) ok=false;
+        if(q){
+          var hay=norm(info.name+" "+theme+" "+codeLabel(code)+" p"+code);
+          if(hay.indexOf(q)===-1) ok=false;
+        }
+        card.style.display=ok?"":"none";
+        if(ok){ any=true; visible++; }
+      });
+      sec.style.display=any?"":"none";
+      sec.querySelector("[data-sel-n]").textContent=selN?selN+(selN===1?" selecionado":" selecionados"):"";
+    });
+    document.getElementById("cat-empty").classList.toggle("show",visible===0);
+    document.getElementById("cat-count").textContent=
+      visible===273 ? "273 pins para tocar e selecionar · letras de A a Z no montador, logo abaixo" :
+      visible+(visible===1?" pin encontrado":" pins encontrados");
+  }
+  document.getElementById("search").addEventListener("input",function(e){ searchQ=e.target.value; applyFilter(); });
+  themeSel.addEventListener("change",function(e){ themeFilter=e.target.value; applyFilter(); });
+  var onlyBtn=document.getElementById("only-selected");
+  onlyBtn.addEventListener("click",function(){
+    onlySelected=!onlySelected;
+    onlyBtn.setAttribute("aria-pressed",onlySelected?"true":"false");
+    applyFilter();
+  });
+
+  /* ---------- colors & sizes ---------- */
+  var swEl=document.getElementById("swatches");
+  COLORS.forEach(function(c){
+    var b=document.createElement("button");
+    b.type="button"; b.className="swatch"; b.setAttribute("aria-pressed",c===color?"true":"false");
+    b.setAttribute("aria-label","Cor "+c[0]);
+    var bg=c[1] ? "background:linear-gradient(145deg,"+c[1]+" 55%,"+c[2]+")"
+                : "background:conic-gradient(#e75480,#f2c531,#3e9e5f,#2bb3a3,#27406e,#e75480)";
+    b.innerHTML='<i style="'+bg+'"></i>'+esc(c[0]);
+    b.addEventListener("click",function(){
+      color=c;
+      swEl.querySelectorAll(".swatch").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
+      render();
+    });
+    swEl.appendChild(b);
+  });
+  var sizesEl=document.getElementById("sizes");
+  SIZES.forEach(function(s){
+    var b=document.createElement("button");
+    b.type="button"; b.textContent=s; b.setAttribute("aria-pressed",s===size?"true":"false");
+    b.addEventListener("click",function(){
+      size=s;
+      sizesEl.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
+      render();
+    });
+    sizesEl.appendChild(b);
+  });
+
+  /* ---------- nome nas tiras ---------- */
+  var nameText="", nameInput=document.getElementById("nome-tiras");
+  function cleanName(v){ return String(v).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,14); }
+  nameInput.addEventListener("input",function(){ nameText=cleanName(nameInput.value); render(); });
+  nameInput.addEventListener("blur",function(){ nameInput.value=nameText; });
+  function setName(v){ nameText=cleanName(v); nameInput.value=nameText; render(); }
+  document.getElementById("finish-seg").addEventListener("click",function(e){
+    var b=e.target.closest("button[data-finish]"); if(!b) return;
+    finish=b.getAttribute("data-finish");
+    document.querySelectorAll("#finish-seg button").forEach(function(x){
+      x.setAttribute("aria-pressed",x===b?"true":"false");
+    });
+    render();
+  });
+
+  /* ---------- selection ---------- */
+  function togglePin(code){
+    var id="P"+code;
+    if(selected.has(id)) selected.delete(id);
+    else {
+      selected.set(id,{kind:"pin",code:code,label:codeLabel(code),detail:pinInfo[code].theme+" · "+pinInfo[code].name,qty:1});
+      render(); var n=totalPins();
+      toast(codeLabel(code)+" no seu par · "+n+(n===1?" item":" itens")+" na simulação");
+      return;
+    }
+    render();
+  }
+  function changeQty(id,delta){
+    var v=selected.get(id); if(!v) return;
+    v.qty+=delta;
+    if(v.qty<1) selected.delete(id);
+    if(v.qty>20) v.qty=20;
+    render();
+  }
+  function totalPins(){ var n=nameText.length; selected.forEach(function(v){ n+=v.qty; }); return n; }
+  function expanded(){
+    var out=[];
+    selected.forEach(function(v){ for(var i=0;i<v.qty;i++) out.push(v); });
+    return out;
+  }
+
+  var selArea=document.getElementById("sel-area");
+  selArea.addEventListener("click",function(e){
+    var t=e.target.closest("button"); if(!t) return;
+    if(t.id==="clear-all"){ selected.clear(); nameText=""; nameInput.value=""; render(); return; }
+    var inc=t.getAttribute("data-inc"),dec=t.getAttribute("data-dec"),rm=t.getAttribute("data-rm");
+    if(inc) changeQty(inc,1);
+    else if(dec) changeQty(dec,-1);
+    else if(rm==="NAME"){ setName(""); }
+    else if(rm){ selected.delete(rm); render(); }
+  });
+
+  /* ---------- simulation ---------- */
+  var simSvg=document.getElementById("sim-svg"), simPicked=document.getElementById("sim-picked");
+  var custom={}, pickedKey=null, simView="pair", lastLayout=null, showNums=false;
+  var VIEWS={pair:"0 0 640 720", L:"16 60 340 382", R:"284 60 340 382"};
+  function colorSpec(){
+    var base=color[1]||"#f4f4f2";
+    return {name:color[0], base:base, strap:base, metal:color[0]==="Dourado"};
+  }
+  function instances(){
+    var out=[];
+    selected.forEach(function(v,id){
+      for(var k=0;k<v.qty;k++){
+        out.push({key:id+"#"+k, id:id, kind:"pin", code:v.code});
+      }
+    });
+    nameText.split("").forEach(function(ch,i){ out.push({key:"NAME#"+i, id:"NAME", kind:"letter", letter:ch, finish:finish}); });
+    return out;
+  }
+  var SIM_MAX=40;
+  function renderSim(){
+    var all=instances(), items=all.slice(0,SIM_MAX), keys={};
+    items.forEach(function(it){ keys[it.key]=1; });
+    Object.keys(custom).forEach(function(k){ if(!keys[k]) delete custom[k]; });
+    if(pickedKey && !keys[pickedKey]) pickedKey=null;
+    var r=KLScene.svg({color:colorSpec(), size:size, items:items, custom:custom, selectedKey:pickedKey, numbers:showNums,
+      atlas:function(p){ return PIN_ATLAS[p]; }});
+    simSvg.innerHTML=r.svg; lastLayout=r.layout;
+    simSvg.setAttribute("viewBox",VIEWS[simView]);
+    document.getElementById("sim-empty").style.display=all.length?"none":"";
+    var cap="<b>"+esc(color[0])+"</b> · numeração <b>"+esc(size)+"</b>";
+    if(all.length) cap+=" · "+all.length+(all.length===1?" pin":" pins");
+    if(all.length>SIM_MAX) cap+=" (a simulação mostra "+SIM_MAX+")";
+    if(color[0]==="Outra cor") cap+=" · a cor é combinada no WhatsApp";
+    document.getElementById("sim-caption").innerHTML=cap;
+    document.getElementById("sim-tight").hidden=!r.layout.crowded;
+    document.getElementById("sim-reset").disabled=!Object.keys(custom).length;
+    renderPicked();
+  }
+  function itemInfo(key){
+    var id=key.split("#")[0], idx=+key.split("#")[1];
+    if(id==="NAME"){
+      var ch=nameText.charAt(idx); if(!ch) return null;
+      return {id:id, idx:idx, v:{kind:"letter", letter:ch, label:"Letra "+ch, detail:"Nome "+nameText+" · "+finish}};
+    }
+    var v=selected.get(id);
+    return v ? {id:id, v:v} : null;
+  }
+  function renderPicked(){
+    var info=pickedKey && itemInfo(pickedKey);
+    if(!info){ simPicked.hidden=true; simPicked.innerHTML=""; return; }
+    var v=info.v, thumb=v.kind==="pin"
+      ? '<span class="sel-thumb" style="'+spriteStyle(v.code)+'"></span>'
+      : '<span class="sel-thumb letter">'+esc(v.letter)+'</span>';
+    simPicked.hidden=false;
+    simPicked.innerHTML=thumb+'<div class="what"><b>'+esc(v.label)+'</b> <span>'+esc(v.detail)+'</span></div>'+
+      (custom[pickedKey]?'<button type="button" class="btn btn-ghost btn-sm" data-act="auto">Lugar automático</button>':'')+
+      '<button type="button" class="btn btn-ghost btn-sm" data-act="rm" aria-label="Tirar este pin">Tirar</button>';
+  }
+  simPicked.addEventListener("click",function(e){
+    var b=e.target.closest("button[data-act]"); if(!b||!pickedKey) return;
+    if(b.getAttribute("data-act")==="auto"){ delete custom[pickedKey]; renderSim(); }
+    else {
+      var info=itemInfo(pickedKey); pickedKey=null; if(!info) return;
+      if(info.id==="NAME") setName(nameText.slice(0,info.idx)+nameText.slice(info.idx+1));
+      else changeQty(info.id,-1);
+    }
+  });
+  document.getElementById("sim-nums").addEventListener("click",function(){
+    showNums=!showNums; this.setAttribute("aria-pressed",showNums?"true":"false"); renderSim();
+  });
+  document.getElementById("sim-reset").addEventListener("click",function(){ custom={}; pickedKey=null; renderSim(); toast("Pins de volta aos lugares automáticos."); });
+  document.getElementById("sim-view").addEventListener("click",function(e){
+    var b=e.target.closest("button[data-view]"); if(!b) return;
+    simView=b.getAttribute("data-view");
+    document.querySelectorAll("#sim-view button").forEach(function(x){ x.setAttribute("aria-pressed",x===b?"true":"false"); });
+    simSvg.setAttribute("viewBox",VIEWS[simView]);
+  });
+
+  // arrastar pins pelas tiras
+  var drag=null;
+  function svgPoint(e){
+    var pt=simSvg.createSVGPoint(); pt.x=e.clientX; pt.y=e.clientY;
+    var m=simSvg.getScreenCTM(); return m ? pt.matrixTransform(m.inverse()) : null;
+  }
+  simSvg.addEventListener("pointerdown",function(e){
+    var g=e.target.closest(".kl-pin"); if(!g) return;
+    var p=svgPoint(e); if(!p) return;
+    drag={key:g.getAttribute("data-key"), x0:p.x, y0:p.y, moved:false, id:e.pointerId};
+    try{ simSvg.setPointerCapture(e.pointerId); }catch(_){}
+    e.preventDefault();
+  });
+  simSvg.addEventListener("pointermove",function(e){
+    if(!drag||e.pointerId!==drag.id) return;
+    var p=svgPoint(e); if(!p) return;
+    if(!drag.moved && Math.hypot(p.x-drag.x0,p.y-drag.y0)<6) return;
+    drag.moved=true;
+    var n=KLScene.nearest(lastLayout.arms,p.x,p.y);
+    if(n && n.d<90){ custom[drag.key]={arm:n.arm,u:n.u}; pickedKey=drag.key; renderSim(); }
+  });
+  function endDrag(e){
+    if(!drag||e.pointerId!==drag.id) return;
+    if(!drag.moved){ pickedKey = pickedKey===drag.key ? null : drag.key; renderSim(); }
+    drag=null;
+  }
+  simSvg.addEventListener("pointerup",endDrag);
+  simSvg.addEventListener("touchstart",function(e){ if(e.target.closest && e.target.closest(".kl-pin")) e.preventDefault(); },{passive:false});
+  simSvg.addEventListener("pointercancel",endDrag);
+  simSvg.addEventListener("keydown",function(e){ if(e.key==="Escape"){ pickedKey=null; renderSim(); } });
+
+  /* ---------- message ---------- */
+  var nome=document.getElementById("nome"),obs=document.getElementById("obs"),
+      preview=document.getElementById("preview"),errorEl=document.getElementById("error");
+  function buildMessage(){
+    var lines=[];
+    lines.push("Olá, K&L! Vim pela página e quero encomendar um chinelo personalizado.");
+    if(nome.value.trim()) lines.push("Meu nome é "+nome.value.trim()+".");
+    lines.push("");
+    if(selected.size){
+      lines.push("Pins escolhidos:");
+      selected.forEach(function(v){
+        var line="• "+v.label+" — "+v.detail;
+        if(v.qty>1) line+=" ×"+v.qty;
+        lines.push(line);
+      });
+    } else lines.push("Pins escolhidos: (ainda vou escolher)");
+    if(nameText) lines.push("Nome nas tiras: "+nameText+" (letras "+finish+" · "+FINISH_CODE[finish]+", "+nameText.length+(nameText.length===1?" letra)":" letras)"));
+    var ord=orderText();
+    if(ord.length){ lines.push(""); ord.forEach(function(l){ lines.push(l); }); }
+    lines.push("");
+    lines.push("Cor do chinelo: "+color[0]);
+    lines.push("Numeração: "+size);
+    if(obs.value.trim()){ lines.push(""); lines.push("Observações: "+obs.value.trim()); }
+    lines.push("");
+    lines.push("Pode me passar o valor e o prazo? Agradeço!");
+    return lines.join("\n");
+  }
+  [nome,obs].forEach(function(f){ f.addEventListener("input",function(){ preview.textContent=buildMessage(); }); });
+
+  /* ---------- render all ---------- */
+  var barCount=document.getElementById("bar-count"), barThumbs=document.getElementById("bar-thumbs"), barSub=document.getElementById("bar-sub");
+  function render(){
+    // cards
+    for(var code in cardByCode){
+      var card=cardByCode[code], v=selected.get("P"+code);
+      card.classList.toggle("selected",!!v);
+      card.querySelector(".pin-main").setAttribute("aria-pressed",v?"true":"false");
+      if(v) card.querySelector("output").textContent=v.qty;
+    }
+    // selected list
+    if(selected.size===0 && !nameText){
+      selArea.innerHTML='<div class="sel-empty">Nenhum pin selecionado ainda.<br/>Toque nas fotos do catálogo ou escreva um nome.</div>';
+    } else {
+      var items="";
+      selected.forEach(function(v,id){
+        var thumb=v.kind==="pin"
+          ? '<span class="sel-thumb" style="'+spriteStyle(v.code)+'"></span>'
+          : '<span class="sel-thumb letter">'+v.letter+'</span>';
+        items+='<li class="sel-item">'+thumb+'<div class="what"><b>'+esc(v.label)+'</b> <span>'+esc(v.detail)+'</span></div>'+
+          '<div class="qty"><button type="button" data-dec="'+esc(id)+'" aria-label="Diminuir quantidade de '+esc(v.label)+'">−</button>'+
+          '<output aria-label="Quantidade">'+v.qty+'</output>'+
+          '<button type="button" data-inc="'+esc(id)+'" aria-label="Aumentar quantidade de '+esc(v.label)+'">+</button></div>'+
+          '<button type="button" class="rm" data-rm="'+esc(id)+'" aria-label="Remover '+esc(v.label)+'">✕</button></li>';
+      });
+      if(nameText){
+        items+='<li class="sel-item"><span class="sel-thumb letter">'+esc(nameText.charAt(0))+'</span><div class="what"><b>Nome '+esc(nameText)+'</b> <span>'+
+          nameText.length+(nameText.length===1?" letra":" letras")+' · '+FINISH_CODE[finish]+' · '+finish+'</span></div>'+
+          '<button type="button" class="rm" data-rm="NAME" aria-label="Tirar o nome">✕</button></li>';
+      }
+      var n=totalPins();
+      selArea.innerHTML='<ul class="sel-list">'+items+'</ul>'+
+        '<div class="sel-foot"><span>'+n+(n===1?" pin selecionado":" pins selecionados")+'</span>'+
+        '<button type="button" class="clear" id="clear-all">Limpar tudo</button></div>';
+    }
+    var total=totalPins();
+    barCount.textContent=total===0?"Nenhum pin ainda":(total===1?"1 item no par":total+" itens no par");
+    var th="", inst=instances().slice(-3);
+    inst.forEach(function(it){ th+= it.kind==="pin" ? '<span style="'+spriteStyle(it.code)+'"></span>' : '<span class="l">'+esc(it.letter)+'</span>'; });
+    barThumbs.innerHTML=th; barThumbs.hidden=!th;
+    barSub.textContent=total?"veja como ficou no chinelo":"toque nos pins do catálogo";
+    preview.textContent=buildMessage();
+    renderSim();
+    applyFilter();
+  }
+
+  document.getElementById("send").addEventListener("click",function(){
+    if(!selected.size && !nameText){
+      errorEl.textContent="Quase lá: toque em pelo menos um pin do catálogo (ou escreva um nome) para montar o pedido.";
+      errorEl.classList.add("show");
+      document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
+      return;
+    }
+    errorEl.classList.remove("show");
+    window.open(WA+"?text="+encodeURIComponent(buildMessage()),"_blank","noopener");
+  });
+  document.getElementById("copy").addEventListener("click",function(){
+    var msg=buildMessage();
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(msg).then(
+        function(){ toast("Mensagem copiada."); },
+        function(){ toast("Não consegui copiar — a mensagem está na prévia acima."); });
+    } else toast("Copie o texto da prévia acima.");
+  });
+
+  /* ---------- download / share simulation ---------- */
+  var atlasImgs={};
+  function loadImg(src){
+    return new Promise(function(res,rej){ var im=new Image(); im.onload=function(){ res(im); }; im.onerror=rej; im.src=src; });
+  }
+  function loadAtlas(part){
+    if(atlasImgs[part]) return Promise.resolve(atlasImgs[part]);
+    return loadImg(PIN_ATLAS[part]).then(function(im){ atlasImgs[part]=im; return im; });
+  }
+  function pinDataUrl(imgs,code){
+    var t=KLScene.tile(code), c=document.createElement("canvas"), w=240/KLScene.ZOOM, off=(240-w)/2;
+    c.width=c.height=160;
+    c.getContext("2d").drawImage(imgs[t.part-1],t.sx+off,t.sy+off,w,w,0,0,160,160);
+    return c.toDataURL("image/jpeg",0.9);
+  }
+  function wrapLines(ctx,text,maxW){
+    var words=text.split(" "),cur="",lines=[];
+    words.forEach(function(w){
+      if(ctx.measureText(cur+" "+w).width>maxW && cur){ lines.push(cur); cur=w; }
+      else cur=cur?cur+" "+w:w;
+    });
+    if(cur) lines.push(cur);
+    return lines;
+  }
+  function itemLabel(it){ return it.kind==="pin" ? codeLabel(it.code) : "Letra "+it.letter; }
+  function orderGroups(){
+    var it=instances(); if(!it.length) return null;
+    return KLScene.layout(it.slice(0,SIM_MAX), custom, size).groups;
+  }
+  function orderText(){
+    var gs=orderGroups(); if(!gs) return [];
+    var out=["Posição no chinelo (números da imagem; em cada tira, do dedo para a ponta):"];
+    ["L","R"].forEach(function(f){
+      var mine=gs.filter(function(g){ return g.foot===f && g.pins.length; });
+      if(!mine.length) return;
+      out.push(f==="L"?"Pé esquerdo":"Pé direito");
+      mine.forEach(function(g){
+        out.push("• Tira de "+g.strap+": "+g.pins.map(function(p){ return p.n+". "+itemLabel(p.item); }).join(" · "));
+      });
+    });
+    if(instances().length>SIM_MAX) out.push("(a simulação mostra só os "+SIM_MAX+" primeiros)");
+    return out;
+  }
+  function drawSimulation(){
+    return Promise.all([loadAtlas(1),loadAtlas(2)]).then(function(imgs){
+      var cache={};
+      var items=instances().slice(0,SIM_MAX);
+      var r=KLScene.svg({color:colorSpec(), size:size, items:items, custom:custom, numbers:true,
+        atlas:function(p){ return PIN_ATLAS[p]; },
+        pinHref:function(code){ return cache[code]||(cache[code]=pinDataUrl(imgs,code)); }});
+      var dark=window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      var stageBg=dark?"#3a242e":"#f7e3e8";
+      var svgText='<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 720" width="1280" height="1440">'+
+        '<rect width="640" height="720" fill="'+stageBg+'"/>'+r.svg+'</svg>';
+      var url=URL.createObjectURL(new Blob([svgText],{type:"image/svg+xml"}));
+      return loadImg(url).then(function(scene){
+        URL.revokeObjectURL(url);
+        var W=1080, sw=820, sh=sw*720/640, sx=(W-sw)/2, sy=170;
+        // legenda: uma coluna por pé
+        var meas=document.createElement("canvas").getContext("2d");
+        var colW=(W-140-40)/2, cols=[];
+        ["L","R"].forEach(function(f){
+          var lines=[];
+          r.layout.groups.filter(function(g){ return g.foot===f && g.pins.length; }).forEach(function(g){
+            meas.font="600 27px Jost, sans-serif";
+            lines.push({t:"Tira de "+g.strap, bold:true});
+            meas.font="27px Jost, sans-serif";
+            wrapLines(meas, g.pins.map(function(p){ return p.n+". "+itemLabel(p.item); }).join("  ·  "), colW).forEach(function(l){ lines.push({t:l}); });
+          });
+          cols.push(lines);
+        });
+        var nLines=Math.max(cols[0].length, cols[1].length);
+        var legendTop=sy+sh+110;
+        var H=Math.max(1350, legendTop+ (nLines? 56+nLines*38 : 0) + 60);
+        var cv=document.createElement("canvas"); cv.width=W; cv.height=H;
+        var ctx=cv.getContext("2d");
+        var ink=dark?"#f6e3e8":"#4a2c33", muted=dark?"#c9a3ad":"#8a646d", rose=dark?"#e58aa5":"#a84363";
+        ctx.fillStyle=dark?"#2c1a21":"#fbe7ea"; ctx.fillRect(0,0,W,H);
+        ctx.textAlign="center";
+        ctx.fillStyle=ink; ctx.font="600 60px 'Cormorant Garamond', Georgia, serif";
+        ctx.fillText("K&L · Havaianas Personalizadas",W/2,88);
+        ctx.font="32px Jost, sans-serif"; ctx.fillStyle=muted;
+        ctx.fillText("Simulação do meu par",W/2,136);
+        ctx.save();
+        ctx.beginPath(); ctx.roundRect ? ctx.roundRect(sx,sy,sw,sh,36) : ctx.rect(sx,sy,sw,sh); ctx.clip();
+        ctx.drawImage(scene,sx,sy,sw,sh);
+        ctx.restore();
+        // rótulos dos pés
+        ctx.font="600 28px Jost, sans-serif"; ctx.fillStyle=muted;
+        ctx.fillText("Pé esquerdo", sx+sw*186/640, sy+sh-22);
+        ctx.fillText("Pé direito", sx+sw*454/640, sy+sh-22);
+        var ty=sy+sh+56;
+        ctx.fillStyle=ink; ctx.font="600 36px Jost, sans-serif";
+        var cap="Cor: "+color[0]+"  ·  Numeração: "+size;
+        if(nameText) cap+="  ·  Nome: "+nameText;
+        ctx.fillText(cap,W/2,ty);
+        if(nLines){
+          ctx.textAlign="left";
+          ["Pé esquerdo","Pé direito"].forEach(function(title,ci){
+            var x=70+ci*(colW+40), y=legendTop;
+            if(!cols[ci].length) return;
+            ctx.fillStyle=rose; ctx.font="700 30px Jost, sans-serif"; ctx.fillText(title,x,y);
+            y+=46;
+            cols[ci].forEach(function(l){
+              ctx.fillStyle=l.bold?ink:muted; ctx.font=(l.bold?"600 ":"")+"27px Jost, sans-serif";
+              ctx.fillText(l.t,x,y); y+=38;
+            });
+          });
+          ctx.textAlign="center"; ctx.fillStyle=muted; ctx.font="24px Jost, sans-serif";
+          ctx.fillText("Em cada tira, os números vão do dedo para a ponta.",W/2,H-34);
+        }
+        return new Promise(function(res,rej){
+          try{ cv.toBlob(function(b){ b?res(b):rej(new Error("blob")); },"image/png"); }catch(err){ rej(err); }
+        });
+      });
+    });
+  }
+  function saveBlob(blob,name){
+    var a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);
+    a.download=name||"simulacao-kl-chinelos.png";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); },4000);
+  }
+  function busy(btn,on){ btn.disabled=on; btn.classList.toggle("is-busy",on); }
+  var dlBtn=document.getElementById("download-sim"), shBtn=document.getElementById("share-sim");
+  document.getElementById("share-order").addEventListener("click",function(){
+    if(!selected.size && !nameText){ toast("Escolha pelo menos um pin ou escreva um nome."); return; }
+    shBtn.click();
+  });
+  dlBtn.addEventListener("click",function(){
+    busy(dlBtn,true);
+    drawSimulation().then(function(blob){ saveBlob(blob); toast("Simulação baixada."); })
+      .catch(function(){ toast("Não consegui gerar a imagem agora. Tente de novo."); })
+      .then(function(){ busy(dlBtn,false); });
+  });
+  shBtn.addEventListener("click",function(){
+    busy(shBtn,true);
+    drawSimulation().then(function(blob){
+      var file=new File([blob],"simulacao-kl-chinelos.png",{type:"image/png"});
+      if(navigator.canShare && navigator.canShare({files:[file]})){
+        var msg=buildMessage();
+        if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(msg).catch(function(){});
+        return navigator.share({files:[file],title:"Meu chinelo K&L",text:msg}).catch(function(){});
+      }
+      saveBlob(blob);
+      toast("Imagem baixada. Anexe na conversa da K&L no WhatsApp.");
+    }).catch(function(){ toast("Não consegui gerar a imagem agora. Tente de novo."); })
+      .then(function(){ busy(shBtn,false); });
+  });
+
+  // hide mobile bar while builder is on screen
+  var bar=document.getElementById("mobile-bar");
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ bar.classList.toggle("hidden",en.isIntersecting); });
+    },{threshold:0.08}).observe(document.getElementById("montar"));
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
