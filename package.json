@@ -1,0 +1,12 @@
+{
+  "name": "kl-chinelos",
+  "private": true,
+  "description": "Site da K&L Havaianas Personalizadas",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

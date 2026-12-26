@@ -16,11 +16,15 @@ No ar em: https://kl-chinelos.eddcesilva.workers.dev
 A Cloudflare (Workers Builds) publica sozinha a cada push na branch `main`.
 Cada pull request ganha um endereço de prévia, para conferir antes de juntar.
 
-Para publicar do seu computador, sem passar pelo GitHub:
+Para testar ou publicar do seu computador, sem passar pelo GitHub (precisa do Node.js):
 
 ```
-npx wrangler deploy
+npm install
+npm run dev      # abre o site em http://localhost:8787
+npm run deploy   # publica no Worker kl-chinelos
 ```
+
+A versão do Wrangler fica fixa no `package-lock.json`, então o computador e a Cloudflare usam a mesma.
 
 ## Ao trocar imagens
 
